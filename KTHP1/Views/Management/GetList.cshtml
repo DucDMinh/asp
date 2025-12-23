@@ -1,0 +1,10 @@
+﻿@model IEnumerable<KTHP1.Models.Department>
+
+@foreach(var item in Model)
+{
+    var url = "/GetEmpByDepart/" + item.deptid;
+    <li>
+        <a href="@url" class="nav-link">@item.deptname</a>
+    </li>
+}
+
